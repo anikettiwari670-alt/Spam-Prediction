@@ -101,11 +101,11 @@ Install the listed dependencies:
 pip install -r requirements.txt
 ```
 
-The notebook also imports SHAP, which is not currently listed in `requirements.txt`. Install it separately:
+SHAP is included in `requirements.txt`; install the project dependencies using `pip install -r requirements.txt`.
 
-```bash
-pip install shap
-```
+## Dataset Setup
+
+The original dataset is not committed. Place it at `data/spam_detection_dataset.csv` in the repository. The notebook resolves this path whether Jupyter is started from the repository root or the `notebooks/` directory.
 
 ## Dataset Setup
 

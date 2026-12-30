@@ -107,18 +107,6 @@ SHAP is included in `requirements.txt`; install the project dependencies using `
 
 The original dataset is not committed. Place it at `data/spam_detection_dataset.csv` in the repository. The notebook resolves this path whether Jupyter is started from the repository root or the `notebooks/` directory.
 
-## Dataset Setup
-
-Place the dataset in a local `data/` directory (or another location of your choice). The notebook currently contains an absolute Windows file path that points to the original development machine.
-
-Update the `pd.read_csv(...)` statement in the notebook to point to your local copy. For example, if the CSV is stored in the repository's `data/` directory:
-
-```python
-spam_data = pd.read_csv("../data/spam_detection_dataset.csv")
-```
-
-The relative path above assumes the notebook is run from the `notebooks/` directory. Adjust it if your working directory differs.
-
 ## Running the Notebook
 
 Start Jupyter:

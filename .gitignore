@@ -3,3 +3,14 @@ spam_prediction/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+# Local secrets and test output
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+*.log
+*.tmp

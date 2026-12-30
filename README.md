@@ -19,7 +19,7 @@ The notebook loads a dataset containing 20,000 records and the following columns
 | `all_caps` | Indicator for whether the message contains all-caps text |
 | `is_spam` | Target label: 1 = spam, 0 = not spam |
 
-The dataset is not included in this repository. For retraining, place the original file at `data/spam_detection_dataset.csv`; the notebook now resolves this path relative to the repository root or `notebooks/` directory. You must obtain the dataset separately and update the file path in the notebook before running it.
+The dataset is not included in this repository. For retraining, place the original file at `data/spam_detection_dataset.csv`; the notebook resolves this path relative to the repository root or `notebooks/` directory.
 
 ## Workflow
 
@@ -68,7 +68,7 @@ Spam-Prediction/
 ```
 
 - `app.py` provides single-record and batch CSV inference using the saved XGBoost pipeline.
-- `src/data_preprocessing.py` remains an unused placeholder; inference preprocessing is handled by the fitted pipeline stored in `notebooks/XGB_Model.pkl`.
+
 
 ## Installation
 
@@ -144,7 +144,7 @@ Only load Joblib or pickle files from sources you trust.
 - The dataset is not included in this repository; results cannot be reproduced without obtaining it.
 - The notebook uses structured features rather than directly processing raw message text.
 - The app accepts structured numeric features; it does not tokenize or classify raw message text.
-- The dataset is not included, so retraining requires obtaining the original CSV and updating the notebook's dataset path.
+- The dataset is not included; add the original CSV at `data/spam_detection_dataset.csv` to reproduce training.
 - Performance metrics depend on the dataset and execution environment. No fixed accuracy or performance claim is made here.
 
 ## Technologies Used

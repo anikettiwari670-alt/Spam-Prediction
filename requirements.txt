@@ -9,3 +9,4 @@ ipykernel
 xgboost
 jupyter
 imbalanced-learn
+shap

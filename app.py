@@ -6,7 +6,7 @@ import pandas as pd
 import streamlit as st
 
 APP_DIR = Path(__file__).resolve().parent
-MODEL_PATH = APP_DIR / "XGB_Model.pkl"
+MODEL_PATH = APP_DIR / "notebooks" / "XGB_Model.pkl"
 
 st.set_page_config(page_title="Spam Prediction", page_icon="📧", layout="wide")
 st.title("📧 Spam Prediction")

@@ -19,7 +19,7 @@ The notebook loads a dataset containing 20,000 records and the following columns
 | `all_caps` | Indicator for whether the message contains all-caps text |
 | `is_spam` | Target label: 1 = spam, 0 = not spam |
 
-The dataset is not included in this repository. You must obtain the dataset separately and update the file path in the notebook before running it.
+The dataset is not included in this repository. For retraining, place the original file at `data/spam_detection_dataset.csv`; the notebook now resolves this path relative to the repository root or `notebooks/` directory. You must obtain the dataset separately and update the file path in the notebook before running it.
 
 ## Workflow
 

@@ -67,7 +67,8 @@ Spam-Prediction/
 └── .gitignore
 ```
 
-**Note:** `app.py` and `src/data_preprocessing.py` are currently empty placeholders. The implemented analysis is in the notebook; a Streamlit application is not currently provided.
+- `app.py` provides single-record and batch CSV inference using the saved XGBoost pipeline.
+- `src/data_preprocessing.py` remains an unused placeholder; inference preprocessing is handled by the fitted pipeline stored in `notebooks/XGB_Model.pkl`.
 
 ## Installation
 
@@ -132,7 +133,9 @@ Open `notebooks/Spam Prediction.ipynb` and run the cells in sequence after confi
 
 ## Model Artifact
 
-The notebook saves the tuned XGBoost pipeline and its expected feature-column names using Joblib. The saved pipeline includes the preprocessing/resampling/model steps defined in the notebook.
+The notebook saves the tuned XGBoost pipeline and its expected feature-column names using Joblib. The saved pipeline includes the preprocessing/resampling/model steps defined in the notebook. The Streamlit app loads this artifact from `notebooks/XGB_Model.pkl` and aligns incoming records to its saved feature list.
+
+Run the app from the repository root with `streamlit run app.py`.
 
 Only load Joblib or pickle files from sources you trust.
 
@@ -140,7 +143,8 @@ Only load Joblib or pickle files from sources you trust.
 
 - The dataset is not included in this repository; results cannot be reproduced without obtaining it.
 - The notebook uses structured features rather than directly processing raw message text.
-- The Streamlit entry point and preprocessing module are empty; there is no currently implemented web interface or standalone prediction script.
+- The app accepts structured numeric features; it does not tokenize or classify raw message text.
+- The dataset is not included, so retraining requires obtaining the original CSV and updating the notebook's dataset path.
 - Performance metrics depend on the dataset and execution environment. No fixed accuracy or performance claim is made here.
 
 ## Technologies Used

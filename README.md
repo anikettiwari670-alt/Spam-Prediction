@@ -60,8 +60,6 @@ Spam-Prediction/
 │   ├── Spam Prediction.ipynb
 │   ├── Model_Columns.pkl
 │   └── XGB_Model.pkl
-├── src/
-│   └── data_preprocessing.py
 ├── app.py
 ├── requirements.txt
 └── .gitignore

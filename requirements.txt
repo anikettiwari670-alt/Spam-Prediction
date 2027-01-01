@@ -1,20 +1,6 @@
-# Data processing and machine learning
-numpy
-pandas
-scikit-learn
-scipy
-xgboost
-imbalanced-learn
-joblib
-
-# Visualization and model explainability
-matplotlib
-seaborn
-shap
-
-# Streamlit application
-streamlit
-
-# Notebook development
-jupyter
-ipykernel
+streamlit==1.41.1
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+joblib==1.4.2
+xgboost==2.1.4
